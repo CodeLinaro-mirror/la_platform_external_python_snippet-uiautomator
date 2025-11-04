@@ -8,13 +8,13 @@ third_party {
   license_type: NOTICE
   last_upgrade_date {
     year: 2025
-    month: 4
-    day: 29
+    month: 11
+    day: 4
   }
   homepage: "https://github.com/google/snippet-uiautomator"
   identifier {
     type: "Git"
     value: "https://github.com/google/snippet-uiautomator"
-    version: "3296a4d219d984c040d05a13f2245ae5f782b187"
+    version: "77deb38e3646d442ab0ba57985d2e5952d1ca124"
   }
 }
